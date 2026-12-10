@@ -264,12 +264,12 @@ export const skillsData: SkillCategory[] = [
   {
     icon: '🌐',
     category: 'Languages',
-    items: ['Indonesian', 'English', 'Chinese'],
+    items: ['Indonesian', 'English'],
   },
   {
     icon: '🔥',
     category: 'Hobbies',
-    items: ['Gym', 'Coding'],
+    items: ['Gym', 'Piano'],
   },
 ];
 
