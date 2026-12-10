@@ -62,7 +62,7 @@ export const experienceData: Experience[] = [
   {
     role: 'Full Stack Developer - Student Worker & Intern',
     company: 'Institut Teknologi PLN',
-    duration: 'Dec 2025 - Present',
+    duration: 'Dec 2025 - Nov 2026',
     description:
       "Worked as a Full Stack Developer and Intern at ITPLN, managing frontend and backend development to support the institution's digital initiatives. Designed and built the STP ITPLN website using Laravel, developed the Usahakerjasama portal using Native PHP for business collaboration management, and built a PHP based Enterprise Resource Planning system to optimize internal operational processes.",
     image: '/images/itpln1.jpg',
